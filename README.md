@@ -1,0 +1,42 @@
+<div align="center">
+
+# Комп'ютерні мережі та WLAN
+
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Hyper-V](https://img.shields.io/badge/Hyper--V-0078D4?style=for-the-badge&logo=windows11&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
+
+**Практичні домашні завдання з курсу «Комп'ютерні мережі»**
+
+</div>
+
+---
+
+## Про репозиторій
+
+Цей репозиторій містить виконані домашні завдання з курсу **основ комп'ютерних мереж**. Кожен модуль охоплює окрему тему: від базових мережевих понять і моделей OSI та TCP/IP до практичної діагностики.
+
+Усі завдання виконані в середовищі **Ubuntu 22.04 LTS** на віртуальній машині **Hyper-V** (мережа Default Switch). Публічні IP-адреси в звітах замасковано.
+
+---
+
+## Структура репозиторію
+
+```
+hw1/
+├── homework/
+│   └── module1/
+│       └── Fedotov_homework_1.md
+└── README.md
+```
+
+---
+
+## Домашні завдання
+
+| # | Модуль | Теми | Посилання |
+|---|--------|------|-----------|
+| 1 | Module 1 | Основи комп'ютерних мереж: `ip a` (інтерфейс, MAC, IP, маска, gateway, broadcast, hosts), `ip r` (маршрути, DHCP), публічна IP-адреса (`curl ifconfig.io`), NAT, рівні моделі OSI | [Переглянути](homework/module1/Fedotov_homework_1.md) |
+
+---
