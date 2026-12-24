@@ -29,6 +29,8 @@ hw1/
 │   ├── module1/
 │   │   └── Fedotov_homework_1.md
 │   └── module2/
+│       ├── images/
+│       │   └── terminal.png
 │       └── Fedotov_homework_2.md
 └── README.md
 ```
