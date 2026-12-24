@@ -26,8 +26,10 @@
 ```
 hw1/
 ├── homework/
-│   └── module1/
-│       └── Fedotov_homework_1.md
+│   ├── module1/
+│   │   └── Fedotov_homework_1.md
+│   └── module2/
+│       └── Fedotov_homework_2.md
 └── README.md
 ```
 
@@ -38,5 +40,6 @@ hw1/
 | # | Модуль | Теми | Посилання |
 |---|--------|------|-----------|
 | 1 | Module 1 | Основи комп'ютерних мереж: `ip a` (інтерфейс, MAC, IP, маска, gateway, broadcast, hosts), `ip r` (маршрути, DHCP), публічна IP-адреса (`curl ifconfig.io`), NAT, рівні моделі OSI | [Переглянути](homework/module1/Fedotov_homework_1.md) |
+| 2 | Module 2 | Транспортний рівень та служби мережі: відкриті порти та процеси (`ss`), перевірка з'єднань і порівняння TCP та UDP (`nc`), DNS-резолвінг (`dig`, `resolvectl`) | [Переглянути](homework/module2/Fedotov_homework_2.md) |
 
 ---
