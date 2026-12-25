@@ -35,8 +35,12 @@ hw1/
 │   ├── module3/
 │   │   ├── api.py
 │   │   └── Fedotov_homework_3.md
-│   └── module4/
-│       └── Fedotov_homework_4.md
+│   ├── module4/
+│   │   └── Fedotov_homework_4.md
+│   └── module5/
+│       ├── images/
+│       │   └── tcpdump.png
+│       └── Fedotov_homework_5.md
 └── README.md
 ```
 
@@ -50,5 +54,6 @@ hw1/
 | 2 | Module 2 | Транспортний рівень та служби мережі: відкриті порти та процеси (`ss`), перевірка з'єднань і порівняння TCP та UDP (`nc`), DNS-резолвінг (`dig`, `resolvectl`) | [Переглянути](homework/module2/Fedotov_homework_2.md) |
 | 3 | Module 3 | Веб-протоколи та прикладний рівень: HTTP-статуси й методи (`curl`), TLS-сертифікат (`openssl`), безпека cookies, вибір WebSocket та gRPC | [Переглянути](homework/module3/Fedotov_homework_3.md) |
 | 4 | Module 4 | Інфраструктура та мережі в DevOps: маршрутизація (`ip route`), firewall (`iptables`), мережі Docker, port mapping і DNAT, Pod та Service у Kubernetes | [Переглянути](homework/module4/Fedotov_homework_4.md) |
+| 5 | Module 5 | Діагностика та безпека мереж: TCP handshake (`tcpdump`), reverse proxy Nginx, алгоритми балансування, NetworkPolicy, IDS/IPS та Defense in Depth | [Переглянути](homework/module5/Fedotov_homework_5.md) |
 
 ---
