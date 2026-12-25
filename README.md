@@ -28,10 +28,13 @@ hw1/
 ├── homework/
 │   ├── module1/
 │   │   └── Fedotov_homework_1.md
-│   └── module2/
-│       ├── images/
-│       │   └── terminal.png
-│       └── Fedotov_homework_2.md
+│   ├── module2/
+│   │   ├── images/
+│   │   │   └── terminal.png
+│   │   └── Fedotov_homework_2.md
+│   └── module3/
+│       ├── api.py
+│       └── Fedotov_homework_3.md
 └── README.md
 ```
 
@@ -43,5 +46,6 @@ hw1/
 |---|--------|------|-----------|
 | 1 | Module 1 | Основи комп'ютерних мереж: `ip a` (інтерфейс, MAC, IP, маска, gateway, broadcast, hosts), `ip r` (маршрути, DHCP), публічна IP-адреса (`curl ifconfig.io`), NAT, рівні моделі OSI | [Переглянути](homework/module1/Fedotov_homework_1.md) |
 | 2 | Module 2 | Транспортний рівень та служби мережі: відкриті порти та процеси (`ss`), перевірка з'єднань і порівняння TCP та UDP (`nc`), DNS-резолвінг (`dig`, `resolvectl`) | [Переглянути](homework/module2/Fedotov_homework_2.md) |
+| 3 | Module 3 | Веб-протоколи та прикладний рівень: HTTP-статуси й методи (`curl`), TLS-сертифікат (`openssl`), безпека cookies, вибір WebSocket та gRPC | [Переглянути](homework/module3/Fedotov_homework_3.md) |
 
 ---
